@@ -1,4 +1,16 @@
 {
+    "18": {
+        "18.0v1": {
+            "installer": {
+                "mac_arm": "https://thefoundry.s3.amazonaws.com/products/nuke/releases/18.0v1/Nuke18.0v1-mac-arm64.dmg",
+                "mac_x86_64": null,
+                "linux_x86_64": null,
+                "windows_x86_64": null
+            },
+            "date": "Fri, 04 Dec 2026 18:17:44 GMT",
+            "supported": true
+        }
+    },
     "17": {
         "17.0v3": {
             "installer": {
